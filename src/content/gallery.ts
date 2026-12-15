@@ -28,7 +28,7 @@ export const gallery = gallerySchema.parse({
   heading: 'Image gallery',
   lead: 'Explore Site Sentinel containerised entrances, exits and freestanding turnstiles.',
   editingNote:
-    'The first four images have been digitally edited to remove surrounding objects and adjust pavement and lighting. People have been digitally removed from some backgrounds.',
+    'The first four images have been digitally edited to remove surrounding objects and adjust pavement and lighting. Some photos have also been retouched to remove people, signage, timber rails and glare. The blanking cover in the switchboard photo was added digitally.',
   viewLabel: 'View full-size image',
   images: [
     {
@@ -67,31 +67,31 @@ export const gallery = gallerySchema.parse({
       title: 'Open Container Entrance',
     },
     {
-      src: '/images/gallery/container-shutter.jpg',
+      src: '/images/gallery/container-shutter-retouched.jpg',
       alt: 'The roller shutter covers the container entrance beside the Site Sentinel sign.',
       width: 1448,
       height: 1086,
       title: 'Closed Roller Shutter',
     },
     {
-      src: '/images/gallery/turnstile-side.jpg',
+      src: '/images/gallery/turnstile-side-retouched.jpg',
       alt: 'Side view of the turnstiles and the chequer plate floor beneath the raised shutter.',
       width: 1448,
       height: 1086,
       title: 'Turnstiles Viewed from the Side',
     },
     {
-      src: '/images/gallery/turnstile-interior.jpg',
+      src: '/images/gallery/turnstile-interior-retouched.jpg',
       alt: 'Two turnstiles with red indicator lights and a pedestrian gate on the left, viewed from inside.',
       width: 1448,
       height: 1086,
       title: 'Turnstiles and Pedestrian Gate',
     },
     {
-      src: '/images/gallery/turnstile-approach.jpg',
-      alt: 'View past a timber railing towards the turnstiles and the adjacent white door.',
-      width: 1800,
-      height: 1350,
+      src: '/images/gallery/turnstile-approach-retouched.jpg',
+      alt: 'Angled view of the turnstiles and the adjacent white door.',
+      width: 1448,
+      height: 1086,
       title: 'Approach to the Turnstiles',
     },
     {
@@ -109,7 +109,7 @@ export const gallery = gallerySchema.parse({
       title: 'Container Equipment Bay',
     },
     {
-      src: '/images/gallery/switchboard.jpg',
+      src: '/images/gallery/switchboard-retouched.jpg',
       alt: 'Close-up of labelled circuit breakers for the mains, lighting, power outlets and turnstiles.',
       width: 1800,
       height: 1350,
