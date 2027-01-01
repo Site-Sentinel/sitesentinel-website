@@ -55,6 +55,82 @@
   force = true
 
 [[redirects]]
+  from = "/contractors/*"
+  to = "https://app.sitesentinel.com.au/contractors/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contractor-welcome"
+  to = "https://app.sitesentinel.com.au/contractor-welcome"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy_policy"
+  to = "https://app.sitesentinel.com.au/privacy_policy"
+  status = 301
+  force = true
+
+# Customer homepages.
+[[redirects]]
+  from = "/adco"
+  to = "https://app.sitesentinel.com.au/adco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/we-build"
+  to = "https://app.sitesentinel.com.au/we-build"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/multiplex-construction"
+  to = "https://app.sitesentinel.com.au/multiplex-construction"
+  status = 301
+  force = true
+
+# Images and uploads used by Google Wallet passes that were issued from www.
+[[redirects]]
+  from = "/rails/active_storage/*"
+  to = "https://app.sitesentinel.com.au/rails/active_storage/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/hero.png"
+  to = "https://app.sitesentinel.com.au/hero.png"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/logo.png"
+  to = "https://app.sitesentinel.com.au/logo.png"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mobile-icons-660.png"
+  to = "https://app.sitesentinel.com.au/mobile-icons-660.png"
+  status = 301
+  force = true
+
+# The mobile apps check these files on www before opening its links. Apple does
+# not follow redirects here, so serve them from the application directly (200).
+[[redirects]]
+  from = "/.well-known/apple-app-site-association"
+  to = "https://app.sitesentinel.com.au/.well-known/apple-app-site-association"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/.well-known/assetlinks.json"
+  to = "https://app.sitesentinel.com.au/.well-known/assetlinks.json"
+  status = 200
+  force = true
+
+[[redirects]]
   from = "/*"
   to = "/404.html"
   status = 404

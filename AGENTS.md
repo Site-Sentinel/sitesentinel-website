@@ -271,8 +271,8 @@ The Rails application is moving from `www` to `app` so that `www` can point at N
 Until every mobile app and turnstile client has been migrated to `app`, both hosts must
 keep working.
 
-`netlify.toml` already forwards `/users/*`, `/admin/*` and `/api/*` to the `app`
-subdomain. As more application paths are discovered, add them there. Do not add a
+`netlify.toml` already forwards `/users/*`, `/admin/*`, `/api/*`, `/contractors/*` and a
+few other application paths to the `app` subdomain. As more application paths are discovered, add them there. Do not add a
 catch-all proxy: that would silently swallow genuine 404s on this site.
 
 ---
